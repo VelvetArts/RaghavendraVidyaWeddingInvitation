@@ -59,7 +59,7 @@ document.getElementById("shareBtn").addEventListener("click", async () => {
 With immense joy and happiness, we cordially invite you & your family to wedding Ceremony of    
  𝐑𝐚𝐠𝐡𝐚𝐯𝐞𝐧𝐝𝐫𝐚 ❤️ 𝐕𝐢𝐝𝐲𝐚 
 
-📅 Date: Sunday, 06 December 2026
+🗓️ Date: Sunday, 06 December 2026
 
 📍 Venue: Nichalamakki Shri Tirumala Venkataramana Sabhabhavan, Asarkeri
 
